@@ -1,0 +1,9 @@
+{
+  "appUUID": "0142BDDE-3679-44F0-9E00-390B7F97555B",
+  "partnerIdentifier": "bouygues.apps",
+  "name": "approveinvoice",
+  "version": "1.0.0",
+  "release": "117.0.0.10-1",
+  "repositories": [],
+  "autoReactivate": false
+}
